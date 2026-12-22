@@ -1,92 +1,113 @@
 # TRADING-YANG
 AI-powered market analysis, trading simulator and educational platform by Tloreon.
-📊 TRADING YANG 7 PRO
 
-AI-Powered Market Analysis & Trading Simulator
+TRADING YANG 7 PRO v7.6
 
-Developed by Tloreon
+Personal trading analytics and market simulation platform
 
-TRADING YANG 7 PRO is an educational market analysis application designed to analyze cryptocurrency and stock market charts, identify technical signals and simulate trading using virtual funds.
+TRADING YANG 7 PRO is a personal educational project built to explore financial markets, technical analysis, market scanning, and virtual trading.
 
-🚀 Features
+The application combines market indicators, charts, analytical tools, educational materials, and a demo trading environment.
 
-📈 Market Analysis
+«Disclaimer: This project is for educational and demonstration purposes only. It does not execute real trades or provide guaranteed financial predictions.»
 
-- 19 supported assets: 12 cryptocurrencies and 7 MOEX stocks.
-- EMA 9/21/50, RSI 14, MACD and ATR indicators.
-- Bullish, bearish and sideways market assessments.
-- Probabilistic forecasts for the next 12 candles.
-- Multiple timeframes from 1 minute to 1 month.
+---
 
-🔍 Market Scanner
+## 🖼️ Screenshots
 
-- Market-wide asset scanning.
-- Bullish and bearish signal rankings.
-- 45-second cache.
-- Manual refresh.
+### Splash Screen
+![Splash Screen](splash-screen.png)
 
-📊 Interactive Charts
+### Main Dashboard
+![Main Screen](main-screen.png)
 
-- Candlestick charts.
-- EMA overlays.
-- Forecast lines and volatility cones.
-- Zoom, drag and crosshair navigation.
+### Market Analysis
+![Market Analysis](market-analysis.png)
 
-💰 Virtual Trading
+### Market Scanner
+![Market Scanner](market-scanner.png)
 
-- $45,000 virtual balance.
-- Up to 10 open positions.
-- Simulation only — no real transactions.
+### Demo Trading
+![Demo Trading](demo-trading.png)
 
-🎓 Education
+### Tutorials
+![Tutorials](tutorials.png)
 
-- 6 educational tutorials.
-- Candlestick analysis.
-- Trends and support/resistance.
-- RSI and MACD.
-- Risk management.
+---
 
-🔊 Voice & News
+✨ Features
 
-- Voice forecasts using Web Speech API.
-- RSS news from CoinDesk and Cointelegraph.
+- Market Analysis — technical analysis tools for supported market instruments.
+- Technical Indicators — EMA, RSI, MACD, and ATR.
+- Market Scanner — tools for scanning available instruments.
+- Price Charts — visual representation of market data.
+- 12-Candle Forecast — experimental analytical estimates.
+- Demo Trading — virtual trading environment with a starting balance of $45,000.
+- Learning Center — six educational lessons.
+- RSS News — news feeds from CoinDesk and Cointelegraph.
+- Themes — dark and light interface.
+- PWA Support — installable web application with offline functionality.
 
-📱 Technology
+🧠 Analytical System
+
+The project uses technical indicators and market data to generate experimental analytical estimates.
+
+Available indicators:
+
+Indicator| Purpose
+EMA| Moving average analysis
+RSI| Momentum analysis
+MACD| Trend and momentum analysis
+ATR| Volatility analysis
+
+The application may use synthetic sample candles when exchange data is unavailable. Such data must not be interpreted as live market information.
+
+🛠 Technology Stack
 
 - Python
 - SQLite
+- HTML
+- CSS
+- JavaScript
 - PWA
-- Service Worker
-- Web Speech API
-- Termux / Android
+- Termux
+- Android
 
-🖼️ Screenshots
+📱 Platform
 
-Screenshots of TRADING YANG 7 PRO will be displayed here.
+The project is developed and tested locally on Android using Termux and Python.
 
-🛠️ Development Roadmap
+🗺 Roadmap
 
-- [ ] TradingView integration
+Planned improvements:
+
+- [ ] TradingView chart integration
 - [ ] Additional technical indicators
 - [ ] Multi-timeframe analysis
-- [ ] Telegram notification bot
+- [ ] Custom alerts
+- [ ] Telegram bot integration
 - [ ] AI assistant
-- [ ] Advanced trading simulator
-- [ ] Interactive educational courses
-- [ ] Android APK
+- [ ] Historical market replay
+- [ ] Expanded educational section
+- [ ] Android APK packaging
+- [ ] Multilingual interface
+- [ ] Improved application security
 
-⚠️ Disclaimer
+🚀 Project Goals
 
-This project is intended for educational and simulation purposes only.
-
-Market forecasts are probabilistic estimates and are not guaranteed predictions or financial recommendations. The application does not execute real trades.
+The goal of TRADING YANG 7 PRO is to develop a personal market-analysis and simulation platform while learning programming, interface design, data processing, and application development.
 
 👨‍💻 Developer
 
 Tloreon
 
-Telegram: https://t.me/Tloreon
+- GitHub: https://github.com/Tloreon
+- Telegram: https://t.me/Tloreon
 
----
+⚠️ Disclaimer
 
-Built with curiosity, AI and a passion for development.
+TRADING YANG 7 PRO is an independent educational software project.
+
+It is not a brokerage service, exchange, or investment platform. Demo balances and analytical estimates are not real money or guaranteed results.
+
+Use the application for learning and experimentation only.
